@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>color flipper - First JS code</title>
+    <style>
+        #green{
+            background-color: hsl(120, 100%, 25%);
+        }
+        #red{
+            background-color: red;
+        }
+        #blue{
+            background-color: blue;
+        }
+        button{
+            font-size: larger;
+            border-radius: 5px;
+            width: 100px;
+            height: 50px;
+            margin: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h1> Color flipper </h1>
+    <button id="green" onclick="setColor('green')">Green</button>
+    <button id="red" onclick="setColor('red')">Red</button>
+    <button id="blue" onclick="setColor('blue')">blue</button>
+    <button id="random" onclick="randomColor()">Random</button>
+    <script src="index.js"></script>
+</body>
+</html>
